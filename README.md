@@ -1,7 +1,25 @@
-# Wufud - Hajj & Umrah Package Booking System
+<div align="center">
 
-Wufūd (وفود) is the Arabic plural for "delegations" or "envoys,". Wufūd means groups of representatives, ambassadors, or delegations sent by various tribes to meet a leader or ruler.
-This repository is a schema-per-tenant Hajj and Umrah booking SaaS: NestJS + MikroORM on PostgreSQL, Next.js on Tailwind 4, Traefik at the edge.
+<img src="./frontend/public/logo.svg" alt="Wufud" width="220" />
+
+<h1>Wufud — Hajj &amp; Umrah Booking SaaS</h1>
+
+<p>A multi-tenant platform for Hajj and Umrah agencies to manage packages, bookings, payments, pilgrims, and branch operations.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?logo=next.js&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-149eca?logo=react&amp;logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06b6d4?logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/NestJS-ea2845?logo=nestjs&amp;logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/MikroORM-2536a8?logoColor=white" alt="MikroORM" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169e1?logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-dc382d?logo=redis&amp;logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-2496ed?logo=docker&amp;logoColor=white" alt="Docker" />
+</p>
+
+</div>
+
+---
 
 ## Stack
 
