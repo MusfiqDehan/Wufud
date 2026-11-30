@@ -1,5 +1,21 @@
 [
   {
+    "version": "1.40",
+    "date": "2026-11-30",
+    "type": "minor",
+    "title": "Platform Improvements & Features (1.40)",
+    "summary": "Automated release 1.40 with 1 update(s) across platform services.",
+    "changes": [
+      {
+        "category": "maintenance",
+        "text": "center Wufud README header",
+        "hash": "7a077f1",
+        "commitUrl": "https://github.com/MusfiqDehan/Wufud/commit/7a077f167ee3e0a06b18a5eff9c5cb52143e717e",
+        "author": "Md. Musfiqur Rahaman"
+      }
+    ]
+  },
+  {
     "version": "1.39",
     "date": "2026-11-01",
     "type": "minor",

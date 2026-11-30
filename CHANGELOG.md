@@ -3,6 +3,16 @@
 All notable changes to the **Wufud** SaaS platform will be documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## What's Changed in 1.40 (2026-11-30)
+
+### 🛠️ Maintenance & Refactoring
+
+- center Wufud README header ([7a077f1](https://github.com/MusfiqDehan/Wufud/commit/7a077f167ee3e0a06b18a5eff9c5cb52143e717e)) by @Md. Musfiqur Rahaman
+
+**Full Changelog**: https://github.com/MusfiqDehan/Wufud/compare/1.39...1.40
+
+---
+
 ## What's Changed in 1.39 (2026-11-01)
 
 ### 🐛 Bug Fixes & Stability
